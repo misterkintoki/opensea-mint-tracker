@@ -1,0 +1,102 @@
+{
+  "telegram": {
+    "bot_token": "YOUR_BOT_TOKEN",
+    "chat_id": "YOUR_CHAT_ID",
+    "message_thread_id": 0,
+    "_note": "Telegram group/topic for alerts"
+  },
+  "chains": {
+    "ethereum": {
+      "rpc": "https://eth-mainnet.g.alchemy.com/v2/YOUR_KEY",
+      "chain_id": 1,
+      "explorer": "https://etherscan.io",
+      "explorer_api": "https://api.etherscan.io/api",
+      "opensea_chain": "ethereum",
+      "symbol": "ETH",
+      "enabled": true
+    },
+    "base": {
+      "rpc": "https://base-mainnet.g.alchemy.com/v2/YOUR_KEY",
+      "chain_id": 8453,
+      "explorer": "https://basescan.org",
+      "explorer_api": "https://api.basescan.org/api",
+      "opensea_chain": "base",
+      "symbol": "ETH",
+      "enabled": true
+    },
+    "arbitrum": {
+      "rpc": "https://arb-mainnet.g.alchemy.com/v2/YOUR_KEY",
+      "chain_id": 42161,
+      "explorer": "https://arbiscan.io",
+      "explorer_api": "https://api.arbiscan.io/api",
+      "opensea_chain": "arbitrum",
+      "symbol": "ETH",
+      "enabled": false
+    },
+    "optimism": {
+      "rpc": "https://opt-mainnet.g.alchemy.com/v2/YOUR_KEY",
+      "chain_id": 10,
+      "explorer": "https://optimistic.etherscan.io",
+      "explorer_api": "https://api-optimistic.etherscan.io/api",
+      "opensea_chain": "optimism",
+      "symbol": "ETH",
+      "enabled": false
+    },
+    "zora": {
+      "rpc": "https://rpc.zora.energy",
+      "chain_id": 7777777,
+      "explorer": "https://explorer.zora.energy",
+      "explorer_api": "https://explorer.zora.energy/api",
+      "opensea_chain": "zora",
+      "symbol": "ETH",
+      "enabled": false
+    },
+    "avalanche": {
+      "rpc": "https://avax-mainnet.g.alchemy.com/v2/YOUR_KEY",
+      "chain_id": 43114,
+      "explorer": "https://snowtrace.io",
+      "explorer_api": "https://api.snowtrace.io/api",
+      "opensea_chain": "avalanche",
+      "symbol": "AVAX",
+      "enabled": false
+    },
+    "blast": {
+      "rpc": "https://rpc.blast.io",
+      "chain_id": 81457,
+      "explorer": "https://blastscan.io",
+      "explorer_api": "https://api.blastscan.io/api",
+      "opensea_chain": "blast",
+      "symbol": "ETH",
+      "enabled": false
+    }
+  },
+  "filters": {
+    "min_supply": 10,
+    "max_supply": 10000,
+    "min_minters": 5,
+    "max_mint_price_eth": 0.05,
+    "min_unique_minters_pct": 50,
+    "min_score_to_alert": 5
+  },
+  "scoring": {
+    "base_score": 5,
+    "supply_gte_1000_bonus": 1,
+    "minters_gte_10_bonus": 1,
+    "velocity_accelerating_bonus": 1,
+    "verified_contract_bonus": 1,
+    "has_socials_bonus": 1,
+    "multisig_owner_bonus": 1,
+    "opensea_verified_bonus": 2,
+    "ens_holders_bonus": 2
+  },
+  "explorer_api_keys": {
+    "ethereum": "",
+    "base": "",
+    "arbitrum": "",
+    "optimism": ""
+  },
+  "alert_cooldown_seconds": 300,
+  "alert_dedup_ttl_seconds": 86400,
+  "scan_interval_seconds": 12,
+  "blocks_per_scan": 5
+}
