@@ -16,7 +16,7 @@ Real-time NFT mint tracker that monitors new mints on OpenSea-supported chains a
 1. Clone the repo
 2. Install dependencies:
    ```bash
-   pip install requests python-dotenv web3
+   pip install -r requirements.txt
    ```
 3. Copy config:
    ```bash
